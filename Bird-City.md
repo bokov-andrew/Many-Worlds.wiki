@@ -1,0 +1,1 @@
+Bird city is stationed on a cliff it is a series of catacombs cut into the side of the cliff some of [[The bird people]] that reside in this city moved to the [[Floating City Over Lava]].
