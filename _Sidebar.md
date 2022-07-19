@@ -6,6 +6,7 @@
   * Sci-Fi
     * [[Eden]] (water-covered world with ginormous trees and very little metal)
     * [[Zombie Survivors Family Robinson]]
+    * [[cthulhu complex]]
 * Computer Games
     * [[The Denno|https://github.com/bokov-andrew/the-denno]]
 * Microscope Games
